@@ -1,0 +1,12 @@
+# R & RStudio artifacts
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Office drafts & OS files
+*.docx
+*.pdf
+.DS_Store
+Thumbs.db
